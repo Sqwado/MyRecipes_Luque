@@ -16,6 +16,7 @@ Objectif : livrable de qualité **Play Store** (Kotlin, `minSdk 26`, layouts XML
 | [docs/API.md](docs/API.md) | Endpoints TheMealDB utilisés |
 | [docs/maquette/index.html](docs/maquette/index.html) | Maquette visuelle interactive |
 | [docs/maquette.md](docs/maquette.md) | Identité visuelle |
+| [Politique de confidentialité](https://sqwado.github.io/MyRecipes_Luque/) | Page GitHub Pages (Play Store) |
 
 ## Stack
 
@@ -69,6 +70,14 @@ Objectif : livrable de qualité **Play Store** (Kotlin, `minSdk 26`, layouts XML
 - R8 / shrinking activés
 - `applicationId` : `com.sqwado.myrecipes`
 - Pour une publication réelle : keystore + clé API TheMealDB supporter
+- Politique de confidentialité (URL Play Console) :
+  `https://sqwado.github.io/MyRecipes_Luque/`
+
+### Activer GitHub Pages (une fois)
+
+1. Repo GitHub → **Settings** → **Pages**
+2. **Source** : *GitHub Actions*
+3. Après un push sur `master` (ou *Actions* → *Deploy privacy policy* → *Run workflow*), la page est en ligne
 
 ## Licence / attribution
 

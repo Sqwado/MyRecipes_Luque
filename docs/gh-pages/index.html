@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Politique de confidentialité de l’application Android MyRecipes (com.sqwado.myrecipes)." />
+  <title>MyRecipes — Politique de confidentialité</title>
+  <link rel="icon" href="assets/icon.jpg" type="image/jpeg" />
+  <style>
+    :root {
+      --bg: #fff8f5;
+      --surface: #ffffff;
+      --ink: #3d2314;
+      --muted: #6b4335;
+      --primary: #8b4a3b;
+      --accent: #e8917a;
+      --line: #ead5cb;
+      --card: #f8ede7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(ellipse 80% 50% at 10% -10%, #f5c9b055, transparent),
+        radial-gradient(ellipse 60% 40% at 100% 0%, #e8917a33, transparent),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    a { color: var(--primary); }
+    header {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 1rem;
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+    }
+    header img {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      object-fit: cover;
+      box-shadow: 0 8px 24px #8b4a3b33;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.55rem;
+      letter-spacing: -0.02em;
+    }
+    header p {
+      margin: 0.25rem 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto 3rem;
+      padding: 0 1.25rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 1.5rem 1.35rem;
+      box-shadow: 0 12px 40px #3d231414;
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+      margin-bottom: 1.25rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .pill {
+      background: var(--card);
+      border-radius: 999px;
+      padding: 0.2rem 0.75rem;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.8rem;
+    }
+    nav.lang {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+    }
+    nav.lang a {
+      text-decoration: none;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    nav.lang a:hover,
+    nav.lang a.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #f5ede6;
+    }
+    h2 {
+      margin: 1.75rem 0 0.6rem;
+      font-size: 1.15rem;
+      color: var(--primary);
+    }
+    h2:first-of-type { margin-top: 0.5rem; }
+    ul { padding-left: 1.2rem; }
+    li { margin: 0.35rem 0; }
+    .section-en { display: none; }
+    body.show-en .section-fr { display: none; }
+    body.show-en .section-en { display: block; }
+    footer {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 1.25rem 2.5rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="assets/icon.jpg" alt="Icône MyRecipes" width="64" height="64" />
+    <div>
+      <h1>MyRecipes</h1>
+      <p>Politique de confidentialité / Privacy Policy</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+      <div class="meta">
+        <span class="pill">com.sqwado.myrecipes</span>
+        <span>Dernière mise à jour : 8 décembre 2026</span>
+      </div>
+
+      <nav class="lang" aria-label="Langue">
+        <a href="#fr" class="active" id="btn-fr" onclick="setLang('fr'); return false;">Français</a>
+        <a href="#en" id="btn-en" onclick="setLang('en'); return false;">English</a>
+      </nav>
+
+      <div class="section-fr">
+        <h2>1. Qui sommes-nous ?</h2>
+        <p>
+          <strong>MyRecipes</strong> est une application Android permettant de consulter des recettes
+          culinaires via l’API publique <a href="https://www.themealdb.com/" rel="noopener noreferrer" target="_blank">TheMealDB</a>.
+          Cette politique décrit les données traitées lorsque vous utilisez l’application.
+        </p>
+
+        <h2>2. Données collectées</h2>
+        <p>MyRecipes <strong>ne crée pas de compte</strong> et <strong>ne collecte pas</strong> de données personnelles nominatives (nom, e-mail, téléphone, localisation GPS, contacts, photos de l’appareil).</p>
+        <ul>
+          <li><strong>Favoris</strong> : stockés localement sur votre appareil (base Room). Ils ne sont pas envoyés à nos serveurs.</li>
+          <li><strong>Contenus recettes</strong> : téléchargés depuis TheMealDB (textes, images, liens YouTube le cas échéant).</li>
+          <li><strong>État réseau</strong> : l’app vérifie la connectivité pour afficher un bandeau hors-ligne.</li>
+        </ul>
+
+        <h2>3. Permissions Android</h2>
+        <ul>
+          <li><code>INTERNET</code> — charger les recettes et les images.</li>
+          <li><code>ACCESS_NETWORK_STATE</code> — détecter la connexion réseau.</li>
+        </ul>
+        <p>Aucune permission sensible (caméra, micro, localisation précise, contacts, stockage large) n’est demandée.</p>
+
+        <h2>4. Destinataires et services tiers</h2>
+        <ul>
+          <li><strong>TheMealDB</strong> : fourniture des données de recettes. Leur propre politique s’applique aux requêtes réseau vers leurs serveurs.</li>
+          <li><strong>YouTube</strong> (optionnel) : si vous ouvrez une vidéo depuis une fiche recette, vous quittez MyRecipes et êtes soumis aux conditions de YouTube / Google.</li>
+        </ul>
+        <p>Nous n’utilisons pas de SDK publicitaire, d’outil d’analytics commercial, ni de service de tracking utilisateur dans l’application.</p>
+
+        <h2>5. Conservation</h2>
+        <p>Les favoris restent sur l’appareil tant que l’application est installée (ou jusqu’à ce que vous les retiriez / désinstalliez l’app / effaciez les données de l’application).</p>
+
+        <h2>6. Sécurité</h2>
+        <p>Les échanges réseau utilisent HTTPS. Les favoris restent dans le stockage privé de l’application. Aucune garantie absolue n’est possible ; nous limitons volontairement la surface de données.</p>
+
+        <h2>7. Enfants</h2>
+        <p>L’application n’est pas destinée à collecter des informations auprès d’enfants. Elle ne comporte pas de fonctionnalités sociales ou de profils.</p>
+
+        <h2>8. Vos choix</h2>
+        <ul>
+          <li>Supprimer un favori depuis l’écran Favoris.</li>
+          <li>Effacer les données de l’app dans les réglages Android.</li>
+          <li>Désinstaller MyRecipes.</li>
+        </ul>
+
+        <h2>9. Modifications</h2>
+        <p>Cette page peut être mise à jour. La date en tête de document fait foi. Pour une publication Play Store, l’URL de cette page est fournie dans la fiche store.</p>
+
+        <h2>10. Contact</h2>
+        <p>
+          Questions relatives à la confidentialité :
+          <a href="https://github.com/Sqwado/MyRecipes_Luque/issues" rel="noopener noreferrer" target="_blank">ouvrir une issue sur GitHub</a>
+          (dépôt <code>Sqwado/MyRecipes_Luque</code>).
+        </p>
+      </div>
+
+      <div class="section-en">
+        <h2>1. Who we are</h2>
+        <p>
+          <strong>MyRecipes</strong> is an Android app to browse cooking recipes through the public
+          <a href="https://www.themealdb.com/" rel="noopener noreferrer" target="_blank">TheMealDB</a> API.
+          This policy explains what data is processed when you use the app.
+        </p>
+
+        <h2>2. Data we process</h2>
+        <p>MyRecipes <strong>does not create accounts</strong> and <strong>does not collect</strong> personal identifiers (name, email, phone, GPS location, contacts, device photos).</p>
+        <ul>
+          <li><strong>Favorites</strong>: stored locally on your device (Room database). They are not uploaded to our servers.</li>
+          <li><strong>Recipe content</strong>: downloaded from TheMealDB (text, images, YouTube links when available).</li>
+          <li><strong>Network status</strong>: used only to show an offline banner.</li>
+        </ul>
+
+        <h2>3. Android permissions</h2>
+        <ul>
+          <li><code>INTERNET</code> — load recipes and images.</li>
+          <li><code>ACCESS_NETWORK_STATE</code> — detect connectivity.</li>
+        </ul>
+        <p>No sensitive permissions (camera, microphone, precise location, contacts, broad storage) are requested.</p>
+
+        <h2>4. Third parties</h2>
+        <ul>
+          <li><strong>TheMealDB</strong>: recipe data provider. Their own policy applies to requests to their servers.</li>
+          <li><strong>YouTube</strong> (optional): opening a video leaves MyRecipes and is subject to YouTube / Google terms.</li>
+        </ul>
+        <p>The app does not include advertising SDKs, commercial analytics, or user tracking services.</p>
+
+        <h2>5. Retention</h2>
+        <p>Favorites remain on the device while the app is installed (or until you remove them / uninstall / clear app data).</p>
+
+        <h2>6. Security</h2>
+        <p>Network calls use HTTPS. Favorites stay in the app’s private storage. No system is perfectly secure; we intentionally minimize stored data.</p>
+
+        <h2>7. Children</h2>
+        <p>The app is not designed to collect information from children and has no social profiles.</p>
+
+        <h2>8. Your choices</h2>
+        <ul>
+          <li>Remove a favorite in the Favorites screen.</li>
+          <li>Clear app data in Android settings.</li>
+          <li>Uninstall MyRecipes.</li>
+        </ul>
+
+        <h2>9. Changes</h2>
+        <p>This page may be updated. The date at the top is authoritative. The Play Store listing will link to this URL.</p>
+
+        <h2>10. Contact</h2>
+        <p>
+          Privacy questions:
+          <a href="https://github.com/Sqwado/MyRecipes_Luque/issues" rel="noopener noreferrer" target="_blank">open a GitHub issue</a>
+          (repo <code>Sqwado/MyRecipes_Luque</code>).
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    MyRecipes · applicationId <code>com.sqwado.myrecipes</code> ·
+    <a href="https://github.com/Sqwado/MyRecipes_Luque">code source</a>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('show-en', lang === 'en');
+      document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      history.replaceState(null, '', lang === 'en' ? '#en' : '#fr');
+    }
+    if (location.hash === '#en') setLang('en');
+  </script>
+</body>
+</html>
