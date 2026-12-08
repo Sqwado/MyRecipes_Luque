@@ -75,9 +75,12 @@ Objectif : livrable de qualité **Play Store** (Kotlin, `minSdk 26`, layouts XML
 
 ### Activer GitHub Pages (une fois)
 
-1. Repo GitHub → **Settings** → **Pages**
-2. **Source** : *GitHub Actions*
-3. Après un push sur `master` (ou *Actions* → *Deploy privacy policy* → *Run workflow*), la page est en ligne
+Sans cette étape, le workflow échoue avec `Get Pages site failed` / `Not Found`.
+
+1. Ouvre [Settings → Pages](https://github.com/Sqwado/MyRecipes_Luque/settings/pages)
+2. **Build and deployment** → **Source** → choisis **GitHub Actions** (pas “Deploy from a branch”)
+3. Relance le workflow : *Actions* → *Deploy privacy policy (GitHub Pages)* → *Run workflow*
+4. URL : https://sqwado.github.io/MyRecipes_Luque/
 
 ## Licence / attribution
 
