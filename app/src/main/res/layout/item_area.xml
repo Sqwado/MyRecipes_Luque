@@ -24,9 +24,9 @@
             android:layout_height="@dimen/area_avatar_size"
             android:background="@drawable/bg_area_avatar"
             android:gravity="center"
-            android:textAppearance="?attr/textAppearanceTitleLarge"
-            android:textColor="?attr/colorOnPrimaryContainer"
-            tools:text="F" />
+            android:includeFontPadding="false"
+            android:textSize="28sp"
+            tools:text="🇫🇷" />
 
         <TextView
             android:id="@+id/text_name"

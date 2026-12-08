@@ -25,6 +25,7 @@ import com.sqwado.myrecipes.databinding.ItemInstructionStepBinding
 import com.sqwado.myrecipes.ui.cook.CookModeFragment
 import com.sqwado.myrecipes.ui.favorites.FavoritesViewModel
 import com.sqwado.myrecipes.util.AppSnackbar
+import com.sqwado.myrecipes.util.AreaFlags
 import com.sqwado.myrecipes.util.InstructionParser
 import com.sqwado.myrecipes.util.NutriScoreCalculator
 import com.sqwado.myrecipes.util.ThumbLoader
@@ -243,7 +244,12 @@ class RecipeDetailFragment : Fragment() {
 
         val unavailable = getString(R.string.value_unavailable)
         binding.chipCategory.text = meal.category?.takeIf { it.isNotBlank() } ?: unavailable
-        binding.chipArea.text = meal.area?.takeIf { it.isNotBlank() } ?: unavailable
+        val areaLabel = meal.area?.takeIf { it.isNotBlank() }
+        binding.chipArea.text = if (areaLabel != null) {
+            "${AreaFlags.emojiForLabel(areaLabel)} $areaLabel"
+        } else {
+            unavailable
+        }
 
         val youtube = meal.youtubeUrl?.takeIf { it.isNotBlank() }
         binding.chipYoutube.isVisible = youtube != null

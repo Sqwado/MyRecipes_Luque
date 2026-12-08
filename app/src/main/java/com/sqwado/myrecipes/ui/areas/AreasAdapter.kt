@@ -7,6 +7,7 @@ import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
 import com.sqwado.myrecipes.data.model.Area
 import com.sqwado.myrecipes.databinding.ItemAreaBinding
+import com.sqwado.myrecipes.util.AreaFlags
 
 class AreasAdapter(
     private val onAreaClick: (Area) -> Unit,
@@ -30,9 +31,8 @@ class AreasAdapter(
     ) : RecyclerView.ViewHolder(binding.root) {
 
         fun bind(area: Area) {
-            val label = area.displayLabel
-            binding.textName.text = label
-            binding.textInitial.text = label.firstOrNull()?.uppercaseChar()?.toString().orEmpty()
+            binding.textName.text = area.displayLabel
+            binding.textInitial.text = AreaFlags.emojiFor(area)
             binding.root.setOnClickListener { onAreaClick(area) }
         }
     }
