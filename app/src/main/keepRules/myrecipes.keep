@@ -1,5 +1,5 @@
 # Modèles Gson (désérialisation par réflexion)
--keep class com.example.myrecipes_luque.data.model.** { *; }
+-keep class com.sqwado.myrecipes.data.model.** { *; }
 
 # Entity Room (sécurité si consumer rules incomplets)
--keep class com.example.myrecipes_luque.data.local.FavoriteEntity { *; }
+-keep class com.sqwado.myrecipes.data.local.FavoriteEntity { *; }

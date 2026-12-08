@@ -118,7 +118,7 @@
                                 tools:text="65 %" />
                         </LinearLayout>
 
-                        <com.example.myrecipes_luque.ui.widget.NutriScoreView
+                        <com.sqwado.myrecipes.ui.widget.NutriScoreView
                             android:id="@+id/nutri_score_view"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"

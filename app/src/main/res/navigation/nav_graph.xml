@@ -7,7 +7,7 @@
 
     <fragment
         android:id="@+id/categoriesFragment"
-        android:name="com.example.myrecipes_luque.ui.categories.CategoriesFragment"
+        android:name="com.sqwado.myrecipes.ui.categories.CategoriesFragment"
         android:label="@string/nav_categories"
         tools:layout="@layout/fragment_categories">
         <action
@@ -21,7 +21,7 @@
 
     <fragment
         android:id="@+id/areasFragment"
-        android:name="com.example.myrecipes_luque.ui.areas.AreasFragment"
+        android:name="com.sqwado.myrecipes.ui.areas.AreasFragment"
         android:label="@string/nav_cuisines"
         tools:layout="@layout/fragment_areas">
         <action
@@ -35,7 +35,7 @@
 
     <fragment
         android:id="@+id/recipesFragment"
-        android:name="com.example.myrecipes_luque.ui.recipes.RecipesFragment"
+        android:name="com.sqwado.myrecipes.ui.recipes.RecipesFragment"
         android:label="{filterName}"
         tools:layout="@layout/fragment_recipes">
         <argument
@@ -56,7 +56,7 @@
 
     <fragment
         android:id="@+id/recipeDetailFragment"
-        android:name="com.example.myrecipes_luque.ui.detail.RecipeDetailFragment"
+        android:name="com.sqwado.myrecipes.ui.detail.RecipeDetailFragment"
         android:label="{mealName}"
         tools:layout="@layout/fragment_recipe_detail">
         <argument
@@ -76,7 +76,7 @@
 
     <fragment
         android:id="@+id/cookModeFragment"
-        android:name="com.example.myrecipes_luque.ui.cook.CookModeFragment"
+        android:name="com.sqwado.myrecipes.ui.cook.CookModeFragment"
         android:label="@string/cook_mode_title"
         tools:layout="@layout/fragment_cook_mode">
         <argument
@@ -95,7 +95,7 @@
 
     <fragment
         android:id="@+id/searchFragment"
-        android:name="com.example.myrecipes_luque.ui.search.SearchFragment"
+        android:name="com.sqwado.myrecipes.ui.search.SearchFragment"
         android:label="@string/nav_search"
         tools:layout="@layout/fragment_search">
         <action
@@ -109,7 +109,7 @@
 
     <fragment
         android:id="@+id/favoritesFragment"
-        android:name="com.example.myrecipes_luque.ui.favorites.FavoritesFragment"
+        android:name="com.sqwado.myrecipes.ui.favorites.FavoritesFragment"
         android:label="@string/nav_favorites"
         tools:layout="@layout/fragment_favorites">
         <action

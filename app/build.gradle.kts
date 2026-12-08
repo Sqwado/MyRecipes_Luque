@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.myrecipes_luque"
+    namespace = "com.sqwado.myrecipes"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        // applicationId hors com.example.* (rejeté par le Play Store)
+        // applicationId distinct du namespace (contrainte Play Store / id installé)
         applicationId = "com.ynov.myrecipes.luque"
         minSdk = 26
         targetSdk = 37
