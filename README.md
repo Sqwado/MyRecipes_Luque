@@ -67,7 +67,7 @@ Objectif : livrable de qualité **Play Store** (Kotlin, `minSdk 26`, layouts XML
 - APK : `app/build/outputs/apk/release/`
 - AAB : `app/build/outputs/bundle/release/`
 - R8 / shrinking activés
-- `applicationId` : `com.ynov.myrecipes.luque`
+- `applicationId` : `com.sqwado.myrecipes`
 - Pour une publication réelle : keystore + clé API TheMealDB supporter
 
 ## Licence / attribution

@@ -10,8 +10,7 @@ android {
     }
 
     defaultConfig {
-        // applicationId distinct du namespace (contrainte Play Store / id installé)
-        applicationId = "com.ynov.myrecipes.luque"
+        applicationId = "com.sqwado.myrecipes"
         minSdk = 26
         targetSdk = 37
         versionCode = 1
