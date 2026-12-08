@@ -58,10 +58,13 @@
     <dimen name="detail_bottom_button_min_height">44dp</dimen>
     <dimen name="instruction_step_index_width">28dp</dimen>
     <dimen name="instruction_step_badge_size">36dp</dimen>
+    <dimen name="instruction_step_connector_width">3dp</dimen>
+    <dimen name="instruction_step_connector_min_height">16dp</dimen>
     <dimen name="cook_step_text_min_height">140dp</dimen>
-    <dimen name="cook_step_badge_size">56dp</dimen>
-    <dimen name="cook_step_card_min_height">200dp</dimen>
-    <dimen name="cook_progress_height">8dp</dimen>
+    <dimen name="cook_step_badge_size">72dp</dimen>
+    <dimen name="cook_step_card_min_height">220dp</dimen>
+    <dimen name="cook_step_accent_width">6dp</dimen>
+    <dimen name="cook_progress_height">10dp</dimen>
 
     <!-- Nutri-score -->
     <dimen name="nutri_bar_height">12dp</dimen>

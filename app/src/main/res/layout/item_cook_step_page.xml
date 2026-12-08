@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -13,52 +14,77 @@
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
         android:orientation="vertical">
 
-        <LinearLayout
+        <TextView
+            android:id="@+id/text_cook_badge"
+            android:layout_width="@dimen/cook_step_badge_size"
+            android:layout_height="@dimen/cook_step_badge_size"
+            android:background="@drawable/bg_step_badge_active"
+            android:elevation="2dp"
+            android:gravity="center"
+            android:textAppearance="?attr/textAppearanceHeadlineMedium"
+            android:textColor="?attr/colorOnPrimary"
+            android:textStyle="bold"
+            tools:text="1" />
+
+        <TextView
+            android:id="@+id/text_cook_phase"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:gravity="center_vertical"
-            android:orientation="horizontal">
+            android:layout_marginTop="@dimen/spacing_xl"
+            android:gravity="center"
+            android:textAppearance="?attr/textAppearanceHeadlineSmall"
+            android:textColor="?attr/colorOnSurface"
+            tools:text="Étape 1 sur 5" />
 
-            <TextView
-                android:id="@+id/text_cook_badge"
-                android:layout_width="@dimen/cook_step_badge_size"
-                android:layout_height="@dimen/cook_step_badge_size"
-                android:background="@drawable/bg_step_badge_active"
-                android:gravity="center"
-                android:textAppearance="?attr/textAppearanceHeadlineSmall"
-                android:textColor="?attr/colorOnPrimary"
-                tools:text="1" />
-
-            <TextView
-                android:id="@+id/text_cook_phase"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="@dimen/spacing_xxl"
-                android:layout_weight="1"
-                android:textAppearance="?attr/textAppearanceHeadlineSmall"
-                android:textColor="?attr/colorOnSurface"
-                tools:text="Étape 1 sur 5" />
-        </LinearLayout>
+        <TextView
+            android:id="@+id/text_cook_hint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:gravity="center"
+            android:text="@string/cook_step_hint"
+            android:textAppearance="?attr/textAppearanceBodySmall"
+            android:textColor="?attr/colorOnSurfaceVariant" />
 
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/card_cook_step"
             style="@style/Widget.MyRecipes.Card"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/spacing_xxl"
-            android:minHeight="@dimen/cook_step_card_min_height">
+            android:layout_marginTop="@dimen/spacing_xxxl"
+            android:minHeight="@dimen/cook_step_card_min_height"
+            app:cardBackgroundColor="@color/md_theme_surface_card">
 
-            <TextView
-                android:id="@+id/text_cook_step"
+            <FrameLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:lineSpacingMultiplier="1.35"
-                android:padding="@dimen/spacing_xxxl"
-                android:textAppearance="?attr/textAppearanceTitleLarge"
-                android:textColor="?attr/colorOnSurface"
-                tools:text="Mix the ingredients carefully." />
+                android:minHeight="@dimen/cook_step_card_min_height">
+
+                <View
+                    android:layout_width="@dimen/cook_step_accent_width"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="start"
+                    android:background="@drawable/bg_cook_step_accent"
+                    android:minHeight="@dimen/cook_step_card_min_height" />
+
+                <TextView
+                    android:id="@+id/text_cook_step"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:lineSpacingMultiplier="1.4"
+                    android:minHeight="@dimen/cook_step_card_min_height"
+                    android:gravity="center_vertical"
+                    android:paddingStart="@dimen/spacing_xxxl"
+                    android:paddingEnd="@dimen/spacing_xxxl"
+                    android:paddingVertical="@dimen/spacing_xxxl"
+                    android:textAppearance="?attr/textAppearanceTitleLarge"
+                    android:textColor="?attr/colorOnSurface"
+                    tools:text="Mix the ingredients carefully until the batter is smooth and glossy." />
+            </FrameLayout>
         </com.google.android.material.card.MaterialCardView>
     </LinearLayout>
 </androidx.core.widget.NestedScrollView>

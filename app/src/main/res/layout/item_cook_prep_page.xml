@@ -27,9 +27,10 @@
             android:id="@+id/text_prep_subtitle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/spacing_xs"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:lineSpacingMultiplier="1.2"
             android:text="@string/cook_prep_subtitle"
-            android:textAppearance="?attr/textAppearanceBodyMedium"
+            android:textAppearance="?attr/textAppearanceBodyLarge"
             android:textColor="?attr/colorOnSurfaceVariant" />
 
         <LinearLayout

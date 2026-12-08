@@ -60,6 +60,9 @@
     <string name="cook_prep_title">Préparer les ingrédients</string>
     <string name="cook_prep_subtitle">Réunis et prépare tout avant de commencer.</string>
     <string name="cook_step_title">Étape %1$d sur %2$d</string>
+    <string name="cook_step_hint">Lis bien l’étape, puis passe à la suivante</string>
+    <string name="cook_prep_progress_label">Préparation</string>
+    <string name="step_label_format">Étape %1$d</string>
     <string name="cook_progress_a11y">Progression : étape %1$d sur %2$d</string>
     <string name="ingredient_line_format">%1$s — %2$s</string>
     <string name="steps_count">%1$d étapes</string>

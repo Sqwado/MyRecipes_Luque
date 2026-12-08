@@ -30,12 +30,13 @@
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="@dimen/detail_content_padding_horizontal"
         android:layout_marginTop="@dimen/spacing_md"
-        android:textAppearance="?attr/textAppearanceLabelLarge"
+        android:gravity="center"
+        android:textAppearance="?attr/textAppearanceTitleSmall"
         android:textColor="?attr/colorOnSurfaceVariant"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/progress_cook"
-        tools:text="1 / 6" />
+        tools:text="1 / 5" />
 
     <androidx.viewpager2.widget.ViewPager2
         android:id="@+id/pager_cook"

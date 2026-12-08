@@ -124,11 +124,11 @@ class CookModeFragment : Fragment() {
             position + 1,
             pageCount,
         )
-        binding.textCookProgressLabel.text = getString(
-            R.string.cook_progress_label,
-            position + 1,
-            pageCount,
-        )
+        binding.textCookProgressLabel.text = if (position == 0) {
+            getString(R.string.cook_prep_progress_label)
+        } else {
+            getString(R.string.cook_progress_label, position, pageCount - 1)
+        }
         binding.buttonPrevious.isEnabled = position > 0
         binding.buttonNext.setText(
             if (position >= pageCount - 1) {

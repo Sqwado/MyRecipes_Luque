@@ -334,6 +334,7 @@ class RecipeDetailFragment : Fragment() {
         }
         binding.containerInstructionSteps.removeAllViews()
         val inflater = layoutInflater
+        val lastIndex = steps.lastIndex
         steps.forEachIndexed { index, step ->
             val itemBinding = ItemInstructionStepBinding.inflate(
                 inflater,
@@ -341,7 +342,9 @@ class RecipeDetailFragment : Fragment() {
                 false,
             )
             itemBinding.textStepIndex.text = getString(R.string.step_index_format, index + 1)
+            itemBinding.textStepLabel.text = getString(R.string.step_label_format, index + 1)
             itemBinding.textStepBody.text = step
+            itemBinding.stepConnector.isVisible = index < lastIndex
             itemBinding.root.setOnClickListener { toggleInstructions() }
             binding.containerInstructionSteps.addView(itemBinding.root)
         }
@@ -372,14 +375,23 @@ class RecipeDetailFragment : Fragment() {
         maxLinesCollapsed: Int,
     ) {
         val body = itemBinding.textStepBody
+        itemBinding.textStepLabel.isVisible = expanded
         if (expanded) {
             body.maxLines = Int.MAX_VALUE
             body.ellipsize = null
-            val pad = resources.getDimensionPixelSize(R.dimen.spacing_xxl)
+            itemBinding.textStepIndex.setBackgroundResource(R.drawable.bg_step_badge_active)
+            itemBinding.textStepIndex.setTextColor(
+                requireContext().getColor(R.color.md_theme_on_primary),
+            )
+            val pad = resources.getDimensionPixelSize(R.dimen.spacing_xl)
             itemBinding.stepContent.setPadding(pad, pad, pad, pad)
         } else {
             body.maxLines = maxLinesCollapsed
             body.ellipsize = TextUtils.TruncateAt.END
+            itemBinding.textStepIndex.setBackgroundResource(R.drawable.bg_step_badge)
+            itemBinding.textStepIndex.setTextColor(
+                requireContext().getColor(R.color.md_theme_on_primary_container),
+            )
             val h = resources.getDimensionPixelSize(R.dimen.spacing_lg)
             val v = resources.getDimensionPixelSize(R.dimen.spacing_md)
             itemBinding.stepContent.setPadding(h, v, h, v)

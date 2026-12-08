@@ -1,23 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
-<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    style="@style/Widget.MyRecipes.Card"
+    android:id="@+id/step_root"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginBottom="@dimen/spacing_sm"
     android:clickable="true"
     android:focusable="true"
-    app:rippleColor="?attr/colorPrimaryContainer">
+    android:orientation="horizontal"
+    android:paddingBottom="@dimen/spacing_xs">
 
     <LinearLayout
-        android:id="@+id/step_content"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:gravity="center_vertical"
-        android:orientation="horizontal"
-        android:paddingHorizontal="@dimen/spacing_lg"
-        android:paddingVertical="@dimen/spacing_md">
+        android:layout_width="@dimen/instruction_step_badge_size"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
 
         <TextView
             android:id="@+id/text_step_index"
@@ -27,20 +23,49 @@
             android:gravity="center"
             android:textAppearance="?attr/textAppearanceTitleSmall"
             android:textColor="?attr/colorOnPrimaryContainer"
+            android:textStyle="bold"
             tools:text="1" />
+
+        <View
+            android:id="@+id/step_connector"
+            android:layout_width="@dimen/instruction_step_connector_width"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:layout_weight="1"
+            android:background="@drawable/bg_step_connector"
+            android:minHeight="@dimen/instruction_step_connector_min_height" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/step_content"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/spacing_lg"
+        android:layout_weight="1"
+        android:background="@drawable/bg_instruction_step_surface"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/spacing_xl"
+        android:paddingVertical="@dimen/spacing_lg">
+
+        <TextView
+            android:id="@+id/text_step_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAppearance="?attr/textAppearanceLabelLarge"
+            android:textColor="?attr/colorPrimary"
+            tools:text="Étape 1" />
 
         <TextView
             android:id="@+id/text_step_body"
-            android:layout_width="0dp"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginStart="@dimen/spacing_lg"
-            android:layout_weight="1"
+            android:layout_marginTop="@dimen/spacing_xs"
             android:ellipsize="end"
-            android:lineSpacingMultiplier="1.2"
+            android:lineSpacingMultiplier="1.25"
             android:maxLines="2"
-            android:textAppearance="?attr/textAppearanceBodyMedium"
+            android:textAppearance="?attr/textAppearanceBodyLarge"
             android:textColor="?attr/colorOnSurface"
-            tools:text="Preheat the oven to 180°C and line a baking tray." />
+            tools:text="Preheat the oven to 180°C and line a baking tray with parchment paper." />
     </LinearLayout>
 
-</com.google.android.material.card.MaterialCardView>
+</LinearLayout>
